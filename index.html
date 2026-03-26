@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IGUALDAD DE GENERO</title>
+
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+<!-- PANEL -->
+<div class="top-panel">
+  <div class="logo-area">
+    <div>
+      <h2>INSTITUCIÓN EDUCATIVA ANTONIO NARIÑO EL MORRO</h2>
+      <p class="slogan">¡IGUALDAD SIN LIMITES!</p>
+    </div>
+  </div>
+
+  <div class="nav-buttons">
+    <button onclick="toggleEncuesta()">Encuesta</button>
+    <button onclick="toggleGrafica()">Gráficas</button>
+  </div>
+</div>
+
+<div class="carousel">
+
+<img src="img1.jpeg" alt="1">
+<img src="img2.jpeg" alt="2">
+<img src="img3.jpeg" alt="3">
+
+
+</div>
+
+
+
+<!-- APRENDE -->
+<section class="card fade-in">
+  <h2>importancia de la igualdad de genero</h2>
+  <p>La igualdad de género es esencial para construir sociedades justas y equilibradas. Permite que todas las personas tengan las
+     mismas oportunidades, sin discriminación. Promueve el respeto,
+     reduce la violencia y fortalece el desarrollo social, económico y educativo en beneficio de toda la comunidad.</p>
+</section>
+
+<!-- GRAFICA -->
+<section id="graficaSec" class="card oculto">
+  <h2>📊 Comparación</h2>
+  <canvas id="grafica"></canvas>
+</section>
+
+<!-- ENCUESTA -->
+<section id="encuesta" class="card oculto">
+  <h2>📝 Encuesta</h2>
+  <div id="preguntas"></div>
+  <button onclick="enviarEncuesta()">Enviar respuestas</button>
+  <p id="resultadoEncuesta"></p>
+</section>
+
+<!-- VIDEOS -->
+<section class="card">
+  <h2>🎥 Videos Educativos</h2>
+
+  <div id="videosContainer">
+
+    <!-- VIDEOs-->
+    <div class="video-card">
+      <img src="v1.jpeg" alt="img1">
+   <a href="https://youtu.be/jjkjaoeYx58?feature=shared" target="_blank">
+        Ver video
+      </a>
+    </div>
+
+       <div class="video-card">
+      <img src="v2.jpeg" alt="img2">
+   <a href="https://youtu.be/jjkjaoeYx58?feature=shared" target="_blank">
+        Ver video
+      </a>
+    </div>
+
+       <div class="video-card">
+      <img src="v3.jpeg" alt="img3">
+   <a href="https://youtu.be/fzfTepHEaEI?feature=shared" target="_blank">
+        Ver video
+      </a>
+    </div>
+
+       <div class="video-card">
+      <img src="v4.jpeg" alt="img4">
+   <a href="https://youtu.be/ImnvTWL2apQ?feature=shared" target="_blank">
+        Ver video
+      </a>
+    </div>
+
+
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <h3>PLATAFORMA EDUCATIVA </h3>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
